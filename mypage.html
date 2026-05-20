@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalil's Profile</title>
+    <style>
+        /* 1. Global Page Layout & Fonts */
+        body {
+            font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #f7f9fa; /* Accurate light grey page canvas background */
+            margin: 0;
+            padding: 0;
+            color: #565656;           /* Smooth dark grey for body text */
+        }
+
+        /* 2. Challenge Container */
+        .container {
+            width: 700px;             /* Fixed width according to instructions */
+            margin: 40px auto;        /* Balanced top/bottom spacing, centered horizontally */
+        }
+
+        /* 3. Re-usable Design System Classes */
+        .card-white {
+            background: #ffffff;
+            padding: 40px;            /* Generous inner padding */
+            margin-bottom: 20px;
+            border: 1px solid #eef2f5;
+            border-radius: 4px;       /* Sleek minimal rounding from assignment */
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04); /* Very soft elegant shadow */
+        }
+
+        .img-circle {
+            border-radius: 50%;       /* Circular profile avatar transformation */
+            object-fit: cover;
+            width: 150px;
+            height: 150px;
+            margin: 15px auto;
+        }
+
+        .text-center {
+            text-align: center;       /* Centers all elements seamlessly */
+        }
+
+        /* 4. Inlining the Social List */
+        .list-inline {
+            list-style: none;         /* Clears bullet points */
+            padding-left: 0px;        /* Clears indentation */
+            margin: 20px 0 0 0;
+        }
+
+        .list-inline > li {
+            display: inline;          /* Horizontal transformation alignment */
+            padding: 0px 20px;        /* Side-by-side anchor spacing */
+        }
+
+        /* 5. Fine-Tuned Typography & Elements */
+        h1 {
+            color: #2B2E4A;           /* Deep elegant header blue-black */
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #2B2E4A;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        /* Subheadings inside the interest cards */
+        .card-white h3 {
+            color: #61B15A;           /* Soft green from Boris's example component text */
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 25px;      /* Clear vertical break before button links */
+        }
+
+        /* The Exact Button Styling requested */
+        .btn-purple {
+            background-color: #4B419F; /* Exact rich Le Wagon purple hex code */
+            color: #ffffff;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            display: inline-block;
+            box-shadow: 0 4px 6px rgba(75, 65, 159, 0.15);
+            transition: all 0.2s ease-in-out;
+        }
+
+        .btn-purple:hover {
+            background-color: #382F85; /* Refined dark state hover transition */
+            box-shadow: 0 6px 12px rgba(75, 65, 159, 0.25);
+        }
+
+        /* Styling social anchors inside the footer inline-list */
+        .list-inline a {
+            color: #4B419F;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+
+        .list-inline a:hover {
+            color: #2B2E4A;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="card-white text-center">
+            <h1>Hello, I'm Khalil</h1>
+            <img src="C:\Users\LENOVO\Desktop\My-profile\Images\Profile.png" alt="Khalil's Profile Picture" class="img-circle">
+            <p>
+                I’m a 23-year-old Tunisian finance student with a passion for continuous learning. I love combining an analytical mindset with creative skills like logo design and web development, while staying active through football, volleyball, and outdoor adventures.
+            </p>
+            <a href="https://www.linkedin.com/in/mohamed-khalil-khlass-37872a2aa/" target="_blank" class="btn-purple">My linkedin</a>
+        </div>
+
+        <div class="card-white text-center">
+            <h3>Creative Design & Branding</h3>
+            <p>I possess a keen eye for visual identity, specializing in logo creation and modern digital design. I love blending analytical thinking with creativity to build impactful visual concepts.</p>
+        </div>
+
+        <div class="card-white text-center">
+            <h3>Web development</h3>
+            <p>Enthusiastic about coding and continuously expanding my skill set to build structured, responsive web structures.</p>
+        </div>
+
+        <div class="card-white text-center">
+            <h3>Active Lifestyle & Sports</h3>
+            <p>Passionate about fitness and collaborative environments. I actively play football and volleyball, which fuels my drive for teamwork, strategy, and continuous personal growth</p>
+        </div>
+
+        <div class="card-white text-center">
+            <h2>Find Me On</h2>
+            <ul class="list-inline">
+                <li><a href="https://www.facebook.com/khalil.khlass.71" target="_blank">Facebook</a></li>
+                <li><a href="https://www.instagram.com/khalilkhlass" target="_blank">Instagram</a></li>
+                <li><a href="https://www.linkedin.com/in/mohamed-khalil-khlass-37872a2aa/" target="_blank">linkedin</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
